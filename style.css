@@ -1,0 +1,337 @@
+* {
+    flex: content;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(to right, #8addf1, #ec92d9);
+    color: #2c3e50;
+}
+h4{
+    color: #e7f1f7;
+    padding: 20px;
+    font-style: italic;
+}
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 28;
+    color: #082436;
+    
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1e272e;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    font-size: 22px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.navbar a:hover {
+    color: #27ae60;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+/* HEADINGS */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* INPUTS */
+input {
+    width: 250px;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+input:focus{
+    border:2px solid #27ae60;
+    outline: none;
+}
+
+/* BUTTONS */
+button {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #219150;
+}
+R{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    align-content: center;
+    
+}
+/* MENU GRID */
+/* Mobile first (default) */
+.menu-grid {
+    display: grid;
+    grid-template-columns: 2fr;
+    gap: 12px;
+}
+
+.container {
+    width: 95%;
+    margin: auto;
+    padding: 10px;
+}
+
+input {
+    width: 50%;
+    text-align: center;
+}
+
+.card {
+    background: rgb(222, 127, 235);
+    padding: 5px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    color: #3498db;
+    transform: scale(0.95);
+    box-shadow: 0 10px 25px rgba(0,0,0,0,15);
+    cursor: pointer;
+}
+
+.card h3 {
+    color: #050505;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.price {
+    color: #b2f3cd;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.card input {
+    width: 60px;
+    padding: 5px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+/* ORDER LIST */
+ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+li {
+    background: #f9f9f9;
+    padding: 12px;
+    margin: 8px auto;
+    width: 260px;
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+li:hover{
+    background: #2980b9;
+    transform: scale(1.05);
+}
+
+/* TOTAL TEXT */
+#total, #paymentTotal, #receiptTotal {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* SUCCESS / MESSAGE */
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+/* RECEIPT TEXT */
+#receiptUser, #receiptID, #receiptStatus {
+    margin: 10px 0;
+}
+
+button:hover{
+    background: #219150;
+    transform: scale(1.05);
+}
+/* PRINT BUTTON */
+button.print {
+    background: #3498db;
+}
+
+button.print:hover {
+    background: #2980b9;
+}
+
+/* MOBILE RESPONSIVE */
+@media (min-width: 600px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .container {
+        width: 90%;
+        padding: 15px;
+    }
+    .card {
+    background: rgb(109, 204, 160);
+    padding: 10px;
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    color: #52aff1;
+    transform: scale(1.00);
+    box-shadow: 0 10px 25px rgba(0,0,0,0,15);
+    cursor: pointer;
+}
+
+.card h3 {
+    color: #050505;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.price {
+    color: #000000;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card input {
+    width: 60px;
+    padding: 6px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+}
+
+@media (min-width: 768px) {
+    .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .card {
+    background: rgb(131, 108, 230);
+    padding: 15px;
+    border-radius: 40px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    color: #3498db;
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0,15);
+    cursor: pointer;
+}
+
+.card h3 {
+    color: #050505;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.price {
+    color: #000000;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card input {
+    width: 60px;
+    padding: 8px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+}
+
+@media (min-width: 1024px) {
+    .menu-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .container {
+        width: 80%;
+    }
+    .card {
+    background: rgb(60, 158, 158);
+    padding: 20px;
+    border-radius: 50px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    color: #3498db;
+    transform: scale(1.10);
+    box-shadow: 0 10px 25px rgba(0,0,0,0,15);
+    cursor: pointer;
+}
+
+.card h3 {
+    color: #050505;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.price {
+    color: #050505;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card input {
+    width: 60px;
+    padding: 10px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+}
